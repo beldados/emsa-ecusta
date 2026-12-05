@@ -7,7 +7,11 @@
       "shortDescription": "Dedicated to enhancing medical education curricula, facilitating peer tutoring, clinical skills mastery, and capacity-building workshops.",
       "fullMission": "Dedicated to enhancing medical education curricula, facilitating peer tutoring, clinical skills mastery, and capacity-building workshops.",
       "logoPath": "/assets/committees/scome/scome.jpg",
-      "colorTheme": { "primary": "#3B82F6", "badgeBg": "bg-blue-500/15", "accentGlow": "shadow-blue-500/20" },
+      "colorTheme": {
+        "primary": "#3B82F6",
+        "badgeBg": "bg-blue-500/15",
+        "accentGlow": "shadow-blue-500/20"
+      },
       "telegramJoinUrl": "https://t.me/emsa_ecusta"
     },
     {
@@ -17,7 +21,11 @@
       "shortDescription": "Advancing preventive health, conducting community medical screenings, and driving health awareness campaigns on NCDs, nutrition, and hygiene.",
       "fullMission": "Advancing preventive health, conducting community medical screenings, and driving health awareness campaigns on NCDs, nutrition, and hygiene.",
       "logoPath": "/assets/committees/scoph/scoph.jpg",
-      "colorTheme": { "primary": "#F97316", "badgeBg": "bg-orange-500/15", "accentGlow": "shadow-orange-500/20" },
+      "colorTheme": {
+        "primary": "#F97316",
+        "badgeBg": "bg-orange-500/15",
+        "accentGlow": "shadow-orange-500/20"
+      },
       "telegramJoinUrl": "https://t.me/emsa_ecusta"
     },
     {
@@ -27,7 +35,11 @@
       "shortDescription": "Promoting sexual and reproductive health education, maternal wellness, gender equality, and destigmatizing crucial health dialogues.",
       "fullMission": "Promoting sexual and reproductive health education, maternal wellness, gender equality, and destigmatizing crucial health dialogues.",
       "logoPath": "/assets/committees/scora/scora.jpg",
-      "colorTheme": { "primary": "#EC4899", "badgeBg": "bg-pink-500/15", "accentGlow": "shadow-pink-500/20" },
+      "colorTheme": {
+        "primary": "#EC4899",
+        "badgeBg": "bg-pink-500/15",
+        "accentGlow": "shadow-pink-500/20"
+      },
       "telegramJoinUrl": "https://t.me/emsa_ecusta"
     },
     {
@@ -37,7 +49,11 @@
       "shortDescription": "Connecting ECUSTA medical scholars to premier international clinical electives, clerkships, and global healthcare systems.",
       "fullMission": "Connecting ECUSTA medical scholars to premier international clinical electives, clerkships, and global healthcare systems.",
       "logoPath": "/assets/committees/scope/scope.jpg",
-      "colorTheme": { "primary": "#06B6D4", "badgeBg": "bg-cyan-500/15", "accentGlow": "shadow-cyan-500/20" },
+      "colorTheme": {
+        "primary": "#06B6D4",
+        "badgeBg": "bg-cyan-500/15",
+        "accentGlow": "shadow-cyan-500/20"
+      },
       "telegramJoinUrl": "https://t.me/emsa_ecusta"
     },
     {
@@ -47,7 +63,11 @@
       "shortDescription": "Advocating for vulnerable communities, healthcare equity, refugee medical relief, human rights, and humanitarian medical ethics.",
       "fullMission": "Advocating for vulnerable communities, healthcare equity, refugee medical relief, human rights, and humanitarian medical ethics.",
       "logoPath": "/assets/committees/scorp/scorp.jpg",
-      "colorTheme": { "primary": "#10B981", "badgeBg": "bg-emerald-500/15", "accentGlow": "shadow-emerald-500/20" },
+      "colorTheme": {
+        "primary": "#10B981",
+        "badgeBg": "bg-emerald-500/15",
+        "accentGlow": "shadow-emerald-500/20"
+      },
       "telegramJoinUrl": "https://t.me/emsa_ecusta"
     },
     {
@@ -57,7 +77,11 @@
       "shortDescription": "Fostering academic inquiry, bio-statistical literacy, research methodology symposia, and global student research exchanges.",
       "fullMission": "Fostering academic inquiry, bio-statistical literacy, research methodology symposia, and global student research exchanges.",
       "logoPath": "/assets/committees/score/score.jpg",
-      "colorTheme": { "primary": "#8B5CF6", "badgeBg": "bg-purple-500/15", "accentGlow": "shadow-purple-500/20" },
+      "colorTheme": {
+        "primary": "#8B5CF6",
+        "badgeBg": "bg-purple-500/15",
+        "accentGlow": "shadow-purple-500/20"
+      },
       "telegramJoinUrl": "https://t.me/emsa_ecusta"
     }
   ],
@@ -67,11 +91,14 @@
       "batchId": "batch_2026_2027",
       "committeeSlug": "scome",
       "isDirector": true,
-      "officialTitle": "LOCAL OFFICER ON MEDICAL EDUCATION (LOME)",
+      "officialTitle": "Director",
       "fullName": "Natanim Amare",
       "batchTier": "Pre-Clinical Year II",
       "portraitPath": "/assets/leadership/2026-2027/scome-1.jpg",
-      "socialLinks": { "telegram": "https://t.me/emsa_ecusta", "email": "scome.ecusta@gmail.com" },
+      "socialLinks": {
+        "telegram": "https://t.me/emsa_ecusta",
+        "email": "scome.ecusta@gmail.com"
+      },
       "rankOrder": 1
     },
     {
@@ -83,7 +110,9 @@
       "fullName": "Amen Tilahun",
       "batchTier": "Pre-Clinical Year II",
       "portraitPath": "/assets/leadership/2026-2027/scome-2.jpg",
-      "socialLinks": { "email": "scome.ecusta@gmail.com" },
+      "socialLinks": {
+        "email": "scome.ecusta@gmail.com"
+      },
       "rankOrder": 2
     },
     {
@@ -91,11 +120,14 @@
       "batchId": "batch_2026_2027",
       "committeeSlug": "scoph",
       "isDirector": true,
-      "officialTitle": "LOCAL PUBLIC HEALTH OFFICER (LPO)",
+      "officialTitle": "Director ",
       "fullName": "Selamawit Abraham",
       "batchTier": "Internship",
       "portraitPath": "/assets/leadership/2026-2027/scoph-1.jpg",
-      "socialLinks": { "telegram": "https://t.me/emsa_ecusta", "email": "scoph.ecusta@gmail.com" },
+      "socialLinks": {
+        "telegram": "https://t.me/emsa_ecusta",
+        "email": "scoph.ecusta@gmail.com"
+      },
       "rankOrder": 1
     },
     {
@@ -107,7 +139,9 @@
       "fullName": "Yanet Shemeles",
       "batchTier": "Pre-Clinical Year II",
       "portraitPath": "/assets/leadership/2026-2027/scoph-2.jpg",
-      "socialLinks": { "email": "scoph.ecusta@gmail.com" },
+      "socialLinks": {
+        "email": "scoph.ecusta@gmail.com"
+      },
       "rankOrder": 2
     },
     {
@@ -115,11 +149,14 @@
       "batchId": "batch_2026_2027",
       "committeeSlug": "scora",
       "isDirector": true,
-      "officialTitle": "LOCAL OFFICER (LORA)",
+      "officialTitle": "Director",
       "fullName": "Yeabsira Eshetu",
       "batchTier": "Clinical Year II",
       "portraitPath": "/assets/leadership/2026-2027/scora-1.jpg",
-      "socialLinks": { "telegram": "https://t.me/emsa_ecusta", "email": "scora.ecusta@gmail.com" },
+      "socialLinks": {
+        "telegram": "https://t.me/emsa_ecusta",
+        "email": "scora.ecusta@gmail.com"
+      },
       "rankOrder": 1
     },
     {
@@ -131,7 +168,9 @@
       "fullName": "Deborah Million",
       "batchTier": "Clinical Year I",
       "portraitPath": "/assets/leadership/2026-2027/scora-2.jpg",
-      "socialLinks": { "email": "scora.ecusta@gmail.com" },
+      "socialLinks": {
+        "email": "scora.ecusta@gmail.com"
+      },
       "rankOrder": 2
     },
     {
@@ -139,11 +178,14 @@
       "batchId": "batch_2026_2027",
       "committeeSlug": "scope",
       "isDirector": true,
-      "officialTitle": "LOCAL EXCHANGE OFFICER (LEO)",
+      "officialTitle": "Director",
       "fullName": "Kalkidan Kifle",
       "batchTier": "Clinical Year I",
       "portraitPath": "/assets/leadership/2026-2027/scope-1.jpg",
-      "socialLinks": { "telegram": "https://t.me/emsa_ecusta", "email": "scope.ecusta@gmail.com" },
+      "socialLinks": {
+        "telegram": "https://t.me/emsa_ecusta",
+        "email": "scope.ecusta@gmail.com"
+      },
       "rankOrder": 1
     },
     {
@@ -155,7 +197,9 @@
       "fullName": "Nitsuh Tsedeke Yegezu",
       "batchTier": "Pre-Clinical Year II",
       "portraitPath": "/assets/leadership/2026-2027/scope-2.jpg",
-      "socialLinks": { "email": "scope.ecusta@gmail.com" },
+      "socialLinks": {
+        "email": "scope.ecusta@gmail.com"
+      },
       "rankOrder": 2
     },
     {
@@ -163,11 +207,14 @@
       "batchId": "batch_2026_2027",
       "committeeSlug": "scorp",
       "isDirector": true,
-      "officialTitle": "LOCAL OFFICER ON HUMAN RIGHTS & PEACE (LORP)",
+      "officialTitle": "Director",
       "fullName": "Ruth Addis",
       "batchTier": "Pre-Clinical Year II",
       "portraitPath": "/assets/leadership/2026-2027/scorp-1.jpg",
-      "socialLinks": { "telegram": "https://t.me/emsa_ecusta", "email": "scorp.ecusta@gmail.com" },
+      "socialLinks": {
+        "telegram": "https://t.me/emsa_ecusta",
+        "email": "scorp.ecusta@gmail.com"
+      },
       "rankOrder": 1
     },
     {
@@ -179,7 +226,9 @@
       "fullName": "Hilina Temesgen",
       "batchTier": "Pre-Clinical Year I",
       "portraitPath": "/assets/leadership/2026-2027/scorp-2.jpg",
-      "socialLinks": { "email": "scorp.ecusta@gmail.com" },
+      "socialLinks": {
+        "email": "scorp.ecusta@gmail.com"
+      },
       "rankOrder": 2
     },
     {
@@ -187,11 +236,14 @@
       "batchId": "batch_2026_2027",
       "committeeSlug": "score",
       "isDirector": true,
-      "officialTitle": "LOCAL OFFICER ON RESEARCH EXCHANGE (LORE)",
+      "officialTitle": "Director",
       "fullName": "Fenet Aboma",
       "batchTier": "Pre-Clinical Year II",
       "portraitPath": "/assets/leadership/2026-2027/score-1.jpg",
-      "socialLinks": { "telegram": "https://t.me/emsa_ecusta", "email": "score.ecusta@gmail.com" },
+      "socialLinks": {
+        "telegram": "https://t.me/emsa_ecusta",
+        "email": "score.ecusta@gmail.com"
+      },
       "rankOrder": 1
     },
     {
@@ -203,7 +255,9 @@
       "fullName": "Elbethel Tibebu",
       "batchTier": "Pre-Clinical Year II",
       "portraitPath": "/assets/leadership/2026-2027/score-2.jpg",
-      "socialLinks": { "email": "score.ecusta@gmail.com" },
+      "socialLinks": {
+        "email": "score.ecusta@gmail.com"
+      },
       "rankOrder": 2
     }
   ]
