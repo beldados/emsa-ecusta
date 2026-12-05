@@ -1,6 +1,7 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { Container } from '@/components/ui/container';
+import { SafeImage } from '@/components/ui/safe-image';
 
 export function Footer() {
   const standingCommittees = [
@@ -76,8 +77,15 @@ export function Footer() {
           {/* Col 1: Institutional Overview */}
           <div className="flex flex-col space-y-4 lg:col-span-2 pr-0 lg:pr-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full border border-rule-gold bg-brand-midnight-deep">
-                <span className="font-serif text-lg font-bold text-brand-gold">E</span>
+              <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full border border-rule-gold bg-brand-midnight-deep p-0.5">
+                <SafeImage
+                  src="/assets/branding/emsa-ecusta.jpg"
+                  alt="EMSA-ECUSTA Logo"
+                  width={40}
+                  height={40}
+                  className="h-full w-full rounded-full object-contain"
+                  fallbackText="EMSA"
+                />
               </div>
               <div>
                 <h3 className="font-serif text-lg font-bold tracking-tight text-content-primary">

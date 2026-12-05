@@ -8,6 +8,11 @@ export const metadata: Metadata = {
   description:
     'Official Medical Student Body at Ethiopian Catholic University of St. Thomas Aquinas (Catholic University of Health Sciences). Cultivating Clinical Excellence. Shaping Our Medical Future.',
   keywords: ['EMSA', 'ECUSTA', 'Medical Students', 'Ethiopia', 'IFMSA', 'Health Advocacy'],
+  icons: {
+    icon: '/assets/branding/emsa-ecusta.jpg',
+    shortcut: '/assets/branding/emsa-ecusta.jpg',
+    apple: '/assets/branding/emsa-ecusta.jpg',
+  },
 };
 
 export default function RootLayout({

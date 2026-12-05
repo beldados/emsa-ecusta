@@ -3,6 +3,7 @@
 import * as React from 'react';
 import { Container } from '@/components/ui/container';
 import { Button } from '@/components/ui/button';
+import { SafeImage } from '@/components/ui/safe-image';
 import { OnboardingModal } from './OnboardingModal';
 
 export function AcademyHero() {
@@ -17,6 +18,18 @@ export function AcademyHero() {
   return (
     <div className="py-20 lg:py-28 text-center bg-gradient-to-b from-brand-midnight to-canvas">
       <Container className="max-w-4xl">
+        <div className="mx-auto mb-5 flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center overflow-hidden rounded-full border border-rule-gold/50 bg-brand-midnight/90 p-1.5 shadow-2xl">
+          <SafeImage
+            src="/assets/branding/emsa-ecusta.jpg"
+            alt="EMSA-ECUSTA Official Logo"
+            width={96}
+            height={96}
+            className="h-full w-full rounded-full object-contain"
+            fallbackText="EMSA"
+            priority
+          />
+        </div>
+
         <span className="text-[11px] font-bold uppercase tracking-widest text-brand-gold">
           PEER CAPACITY BUILDING • EMSA ACADEMY
         </span>

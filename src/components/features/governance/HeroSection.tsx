@@ -1,6 +1,7 @@
 import * as React from 'react';
 import { Container } from '@/components/ui/container';
 import { Button } from '@/components/ui/button';
+import { SafeImage } from '@/components/ui/safe-image';
 
 export function HeroSection() {
   const pillars = ['ADVOCACY', 'INTEGRITY', 'EXCELLENCE', 'SERVICE'];
@@ -11,6 +12,19 @@ export function HeroSection() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-brand-gold/5 blur-[120px] rounded-full pointer-events-none" />
 
       <Container className="relative flex flex-col items-center text-center">
+        {/* EMSA-ECUSTA Logo Emblem */}
+        <div className="mb-6 flex h-24 w-24 sm:h-28 sm:w-28 items-center justify-center overflow-hidden rounded-full border border-rule-gold/50 bg-brand-midnight/90 p-1.5 shadow-2xl">
+          <SafeImage
+            src="/assets/branding/emsa-ecusta.jpg"
+            alt="EMSA-ECUSTA Official Logo"
+            width={112}
+            height={112}
+            className="h-full w-full rounded-full object-contain"
+            fallbackText="EMSA"
+            priority
+          />
+        </div>
+
         {/* Eyebrow badge */}
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-gold/30 bg-brand-gold/10 text-brand-gold text-[11px] font-semibold tracking-widest uppercase mb-6">
           Official EMSA-ECUSTA Student Body

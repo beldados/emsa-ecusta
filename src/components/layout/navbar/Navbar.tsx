@@ -4,6 +4,7 @@ import * as React from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Container } from '@/components/ui/container';
+import { SafeImage } from '@/components/ui/safe-image';
 import { MobileDrawer } from '../mobile-drawer';
 
 export function Navbar() {
@@ -44,8 +45,15 @@ export function Navbar() {
       <Container className="flex h-16 items-center justify-between">
         {/* Brand Identity */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="flex h-10 w-10 items-center justify-center rounded-full border border-rule-gold bg-brand-midnight">
-            <span className="font-serif text-lg font-bold text-brand-gold">E</span>
+          <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full border border-rule-gold bg-brand-midnight p-0.5">
+            <SafeImage
+              src="/assets/branding/emsa-ecusta.jpg"
+              alt="EMSA-ECUSTA Logo"
+              width={40}
+              height={40}
+              className="h-full w-full rounded-full object-contain"
+              fallbackText="EMSA"
+            />
           </div>
           <div className="flex flex-col">
             <span className="font-serif text-base font-bold tracking-tight text-content-primary group-hover:text-brand-gold transition-colors">
